@@ -99,9 +99,9 @@ const options = {
 	          }]
 	        },
 	        options: {
-	          indexAxis: 'y',
+	          indexAxis: 'x',
 	          scales: {
-	            y: {
+	            x: {
 	              beginAtZero: true
 	            }
 	          }
@@ -147,6 +147,7 @@ console.log(myPost.volume);
 // ]
 
 // console.log(graphData[1].name);
+
 
 
 
